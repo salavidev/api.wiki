@@ -1,6 +1,6 @@
-Host: https://api.salavi.com
+<h3>Host: https://api.salavi.com</h3>
 
-Endpoint 1 - /pairs (Overview)
+<h4>Endpoint 1 - /pairs (Overview)</h4>
 
   The /pairs endpoint provides a summary on cryptoasset trading pairs available on the exchange.
 
