@@ -17,6 +17,25 @@ base | string | Mandatory | Symbol/Currency code/Contract Address of a the base 
 target | string | Mandatory | Symbol/Currency code/Contract Address of the target cryptoasset, eg. eth
 </div></b>
 
+```
+[{
+		"ticker_id": "btc_usdt",
+		"base": "btc",
+		"target": "usdt"
+	},
+	{
+		"ticker_id": "eth_usdt",
+		"base": "eth",
+		"target": "usdt"
+	},
+	{
+		"ticker_id": "bnb_usdt",
+		"base": "bnb",
+		"target": "usdt"
+	}
+]
+```
+
 ##
 ### Endpoint 2 - /tickers (Market Info)
 
@@ -42,6 +61,34 @@ high | decimal | Recommended | Rolling 24-hours highest transaction price
 low | decimal | Recommended | Rolling 24-hours lowest transaction price
 
 </div></b>
+
+```
+[{
+		"ticker_id": "eth_usdt",
+		"base_currency": "eth",
+		"target_currency": "usdt",
+		"last_price": "1575.73",
+		"base_volume": "2592",
+		"target_volume": "4062729.82",
+		"bid": "1549.87",
+		"ask": "1578.29",
+		"high": "1575.73",
+		"low": "1567.66"
+	},
+	{
+		"ticker_id": "bnb_usdt",
+		"base_currency": "bnb",
+		"target_currency": "usdt",
+		"last_price": "207.7",
+		"base_volume": "17313",
+		"target_volume": "3586698.7",
+		"bid": "204.5",
+		"ask": "209.3",
+		"high": "207.7",
+		"low": "207.4"
+	}
+]
+```
 
 ##
 ### Endpoint 3 - /orderbook (Order book depth details)
@@ -70,6 +117,41 @@ bids | decimal | Mandatory | An array containing 2 elements. The offer price and
 asks | decimal | Mandatory | An array containing 2 elements. The ask price and quantity for each ask order
 
 </div></b>
+
+```
+{
+	"ticker_id": "",
+	"timestamp": "1697026262655",
+	"bids": [
+		[
+			"27214.20",
+			"0.06000"
+		],
+		[
+			"27192.76",
+			"0.10273"
+		],
+		[
+			"27159.72",
+			"0.06472"
+		]
+	],
+	"asks": [
+		[
+			"27289.50",
+			"0.00001"
+		],
+		[
+			"27318.88",
+			"0.10000"
+		],
+		[
+			"27334.06",
+			"0.09200"
+		]
+	]
+}
+```
 
 ##
 ### Endpoint 4 - /historical_trades (Historical Data)
