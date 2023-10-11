@@ -17,7 +17,7 @@ base | string | Mandatory | Symbol/Currency code/Contract Address of a the base 
 target | string | Mandatory | Symbol/Currency code/Contract Address of the target cryptoasset, eg. eth
 </div></b>
 
-
+<br /><br />
 ### Endpoint 2 - /tickers (Market Info)
 
   The /tickers endpoint provides 24-hour pricing and volume information on each market pair available on an exchange.
