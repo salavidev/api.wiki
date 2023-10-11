@@ -1,5 +1,5 @@
 ### Host: https://api.salavi.com
-<br />
+<p>
 ### Endpoint 1 - /pairs (Overview)
 
   The /pairs endpoint provides a summary on cryptoasset trading pairs available on the exchange.
@@ -15,9 +15,9 @@ Name | Data Type | Category | Description
 ticker_id | string | Mandatory | Identifier of a ticker with delimiter to separate base/target, eg. btc_usdt
 base | string | Mandatory | Symbol/Currency code/Contract Address of a the base cryptoasset, eg. btc
 target | string | Mandatory | Symbol/Currency code/Contract Address of the target cryptoasset, eg. eth
-</div></b>
+</div></b></p>
 
-<br /><br />
+<p>
 ### Endpoint 2 - /tickers (Market Info)
 
   The /tickers endpoint provides 24-hour pricing and volume information on each market pair available on an exchange.
@@ -41,5 +41,5 @@ ask | decimal | Recommended | Current lowest ask price
 high | decimal | Recommended | Rolling 24-hours highest transaction price
 low | decimal | Recommended | Rolling 24-hours lowest transaction price
 
-</div></b>
+</div></b></p>
   
