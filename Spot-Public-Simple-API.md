@@ -1,12 +1,10 @@
-### Host: https://api.salavi.com
+### Host: [https://api.salavi.com](https://api.salavi.com)
 ##
 ### Endpoint 1 - /pairs (Overview)
 
   The /pairs endpoint provides a summary on cryptoasset trading pairs available on the exchange.
 
-  Url: /api/spot/v1/public/simple/pairs
-
-  [#Access URL](https://api.salavi.com/api/spot/v1/public/simple/pairs)
+  Url: /api/spot/v1/public/simple/pairs [[Access URL]](https://api.salavi.com/api/spot/v1/public/simple/pairs)
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-df22a293-7fff-8455-9b76-dca14fde17b7"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">endpoint response description:</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
@@ -41,9 +39,7 @@ target | string | Mandatory | Symbol/Currency code/Contract Address of the targe
 
   The /tickers endpoint provides 24-hour pricing and volume information on each market pair available on an exchange.
 
-  Url: /api/spot/v1/public/simple/tickers
-
-  [#Access URL](https://api.salavi.com/api/spot/v1/public/simple/tickers)
+  Url: /api/spot/v1/public/simple/tickers  [[Access URL]](https://api.salavi.com/api/spot/v1/public/simple/tickers)
 
   <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-4f2b5e1d-7fff-00a6-7cff-3c02666e55a0"><div dir="ltr" style="margin-left:0pt;" align="left">
 
@@ -94,9 +90,7 @@ low | decimal | Recommended | Rolling 24-hours lowest transaction price
 ### Endpoint 3 - /orderbook (Order book depth details)
 The /orderbook/ticker_id endpoint is to provide order book information with at least depth = 100 (50 each side) returned for a given market pair/ticker.
 
-Url: /api/spot/v1/public/simple/orderbook?ticker_id=btc_usdt&depth=100
-
-[#Access URL](https://api.salavi.com/api/spot/v1/public/simple/orderbook?ticker_id=btc_usdt&depth=100)
+Url: /api/spot/v1/public/simple/orderbook?ticker_id=btc_usdt&depth=100 [[Access URL]](https://api.salavi.com/api/spot/v1/public/simple/orderbook?ticker_id=btc_usdt&depth=100)
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-ea4d8b73-7fff-c834-1f80-67fd992b9a3d"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Endpoint parameters:</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
 
@@ -158,9 +152,7 @@ asks | decimal | Mandatory | An array containing 2 elements. The ask price and q
 
 The /historical_trades/ticker_id is used to return data on historical completed trades for a given market pair.
 
-Url: /api/spot/v1/public/simple/historical_trades?ticker_id=btc_usdt&limit=50
-
-[#Access URL](https://api.salavi.com/api/spot/v1/public/simple/historical_trades?ticker_id=btc_usdt&limit=50)
+Url: /api/spot/v1/public/simple/historical_trades?ticker_id=btc_usdt&limit=50 [[Access URL]](https://api.salavi.com/api/spot/v1/public/simple/historical_trades?ticker_id=btc_usdt&limit=50)
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-29c180e3-7fff-28e2-8af8-d61615919bd6"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Endpoint parameters:</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
 
