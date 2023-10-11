@@ -12,10 +12,9 @@ Endpoint 1 - /pairs (Overview)
 
 Name | Data Type | Category | Description
 -- | -- | -- | --
-ticker_id | string | Mandatory | Identifier of a ticker with delimiter to separate base/target, eg. BTC_ETH
-base | string | Mandatory | Symbol/Currency code/Contract Address of a the base cryptoasset, eg. BTC (Contract address for DEX)
-target | string | Mandatory | Symbol/Currency code/Contract Address of the target cryptoasset, eg. ETH (Contract address for DEX)
-pool_id | string | Recommended/Mandatory | pool/pair address or unique ID (Mandatory for DEX)
+ticker_id | string | Mandatory | Identifier of a ticker with delimiter to separate base/target, eg. btc_usdt
+base | string | Mandatory | Symbol/Currency code/Contract Address of a the base cryptoasset, eg. btc
+target | string | Mandatory | Symbol/Currency code/Contract Address of the target cryptoasset, eg. eth
 
 </div></b>
 
