@@ -162,3 +162,24 @@ data | object | Mandatory | side : `The trading direction. BUY or SELL`<br /> ty
     }
 }
 ```
+
+Create response descriptions:
+
+<meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Name | Data Type | Category | Description
+-- | -- | -- | --
+code | number | Mandatory | 0 = success
+message | string | Mandatory | 
+data | object | Mandatory | order_id : `order number`
+</div></b>
+
+```
+{
+    "code": 0,
+    "message": "",
+    "data": {
+        "order_id": 1899726
+    }
+}
+```
