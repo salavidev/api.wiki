@@ -16,10 +16,10 @@ Content-Type: application/json
 
 Name | Data Type | Category | Description
 -- | -- | -- | --
-token | string | Mandatory | open api token
-secret_key | string | Mandatory | open api secret key
-sign | string | Mandatory | digital signature for network communication data
-data | object | Mandatory | coin : <br /> base : <br /> side : <br /> time_from <br /> time_to <br /> page <br /> page_size <br /> type: <br /> hide_cancel : 
+token | string | Mandatory | Open api token
+secret_key | string | Mandatory | Open api secret key
+sign | string | Mandatory | Digital signature for network communication data
+data | object | Mandatory | coin : `The target coin for the trade. eg. btc`<br /> base : `The base coin for the trade. eg. usdt`<br /> side : `The trading direction, "buy" or "sell".`<br /> time_from : `The timestamp when the trade started, in seconds.`<br /> time_to : `The timestamp when the trade ended, in seconds.`<br /> page : `The page number of the trade data.`<br /> page_size : `The number of trade data entries per page.`<br /> type : `Query type: 0 = Historical orders,1 = Current orders,2 = Historical trades,3 = Delivery orders`<br /> hide_cancel : `Hide canceled orders.`
   
 
 </div></b>
