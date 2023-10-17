@@ -183,3 +183,65 @@ data | object | Mandatory | order_id : `order number`
     }
 }
 ```
+
+
+### Endpoint 3 - Cancel Order 
+
+Cancellation of orders.
+
+Method: POST
+
+Content-Type: application/json
+
+  Url: /api/spot/v1/public/open_api/cancel [[Access URL]](https://api.salavi.com/api/spot/v1/public/open_api/cancel)
+
+  <meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Name | Data Type | Category | Description
+-- | -- | -- | --
+token | string | Mandatory | Open api token
+secret_key | string | Mandatory | Open api secret key
+sign | string | Mandatory | Digital signature for network communication data
+data | object | Mandatory | platform: `1 pc-web 2 h5 3 ios 4 andriod 5 open-api` <br /> language: `en,ko,zh,zh-tw` <br /> cancel_all: `cancel all orders:true or false`<br />order_type: `Order type: 1 = Limit, 2 = Market, 3 = Plan`<br /> order: `array of object: {"order_id":1187302,"symbol":"btcusdt"}`
+</div></b>
+
+```
+{
+    "token": "abc",
+    "secret_key": "abc",
+    "sign": "abc",
+    "data": {
+        "platform": 5,
+        "language": "en",
+        "cancel_all": true,
+        "order_type": 1,
+        "order": [
+            {
+                "order_id": 1928341,
+                "symbol": "btcusdt"
+            },
+            {
+                "order_id": 1928345,
+                "symbol": "ethusdt"
+            }
+        ]
+    }
+}
+```
+
+Cancel response descriptions:
+
+<meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Name | Data Type | Category | Description
+-- | -- | -- | --
+code | number | Mandatory | 0 = success
+message | string | Mandatory | 
+</div></b>
+
+```
+{
+    "code": 0,
+    "message": "",
+}
+```
