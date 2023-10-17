@@ -1,5 +1,6 @@
 ###
 ### Host: [https://api.salavi.com](https://api.salavi.com)
+###
 ##
 ### Endpoint 1 - Order List 
 
@@ -40,5 +41,124 @@ data | object | Mandatory | coin : `The target coin for the trade. eg. btc`<br /
 		"type": 1,
 		"hide_cancel": true
 	}
+}
+```
+
+
+List response descriptions:
+
+<meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Name | Data Type | Category | Description
+-- | -- | -- | --
+code | number | Mandatory | 0 = success
+message | string | Mandatory | 
+data | object | Mandatory | count : `The total number of data entries.`<br /> list : `The trading data.`<br /> id : `The order number. `<br />side: `The trading direction.`<br /> created_at : `The time the order was created.` <br /> modify_at: `The time the order was modified."`<br /> price: `Purchase price.` <br /> volume: `Purchase quantity.` <br /> deal_volume : `The quantity that has already been traded.` <br /> deal_price : `The price that has already been traded.` <br /> average_price : `The average price that has already been traded.` <br /> fee : `Transaction fee.` <br /> fee_dt : `Transaction fee discount.` <br /> status : `The order status. 1 = New order 2 = has been executed. 3 = has been partially executed. 4 = has been canceled.5 = pending cancel. 6 = expired `<br /> type : `Query type: 0 = Historical orders,1 = Current orders,2 = Historical trades,3 = Delivery orders` <br / > symbol : `The symbol of the trading pair.` <br /> symbol_name : `The name of the trading pair.` <br /> trigger_status : `Trigger status.` <br /> trigger_args : `Trigger args`
+</div></b>
+
+```
+{
+    "code": 0,
+    "message": "Success",
+    "data": {
+        "count": 2,
+        "list": [
+            {
+                "id": 387042386,
+                "side": "BUY",
+                "created_at": 1697534161,
+                "modify_at": 1697534161,
+                "price": "23551",
+                "volume": "0.11",
+                "deal_volume": "0.000000",
+                "deal_price": "0.00",
+                "average_price": "0.00",
+                "fee": "0.000000",
+                "fee_dt": "0.00000000",
+                "status": 1,
+                "type": 1,
+                "symbol": "btcusdt",
+                "symbol_name": "btc/usdt",
+                "lottery_id": 0,
+                "trigger_args": "0",
+                "trigger_status": 1,
+                "pre_status": 0,
+                "pre_type": 0,
+                "pre_bail": "",
+                "pre_set_vol": "0",
+                "pre_real_vol": "0",
+                "pre_coin_profit": "0",
+                "pre_base_profit": "0"
+            },
+            {
+                "id": 387042294,
+                "side": "BUY",
+                "created_at": 1697534096,
+                "modify_at": 1697534096,
+                "price": "23001",
+                "volume": "0.51",
+                "deal_volume": "0.000000",
+                "deal_price": "0.00",
+                "average_price": "0.00",
+                "fee": "0.000000",
+                "fee_dt": "0.00000000",
+                "status": 1,
+                "type": 1,
+                "symbol": "btcusdt",
+                "symbol_name": "btc/usdt",
+                "lottery_id": 0,
+                "trigger_args": "0",
+                "trigger_status": 1,
+                "pre_status": 0,
+                "pre_type": 0,
+                "pre_bail": "",
+                "pre_set_vol": "0",
+                "pre_real_vol": "0",
+                "pre_coin_profit": "0",
+                "pre_base_profit": "0"
+            }
+        ]
+    }
+}
+```
+
+### Endpoint 2 - Create Order 
+
+Create a trading order.
+
+Method: POST
+
+Content-Type: application/json
+
+  Url: /api/spot/v1/public/open_api/create [[Access URL]](https://api.salavi.com/api/spot/v1/public/open_api/create)
+
+
+<meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Name | Data Type | Category | Description
+-- | -- | -- | --
+token | string | Mandatory | Open api token
+secret_key | string | Mandatory | Open api secret key
+sign | string | Mandatory | Digital signature for network communication data
+data | object | Mandatory | side : `The trading direction. BUY or SELL`<br /> type : `Order type: 1 = Limit, 2 = Market, 3 = Plan`<br /> volume : `Order quantity : 1 = Represents the quantity for buying or selling.2 = For buying, it represents the total price; for selling, it represents the total quantity.`<br /> capital_pword : `capital password`<br /> price : `Trading price. This parameter is not needed for market orders.`<br /> symbol : `The symbol of the trading pair. eg. btcusdt`<br /> platform : `1 pc-web 2 h5 3 ios 4 andriod 5 open-api` <br /> language : `en,ko,zh,zh-tw` <br /> trigger_cond : `1: >=,2: <=`<br />trigger_args : `Trigger args`
+</div></b>
+
+```
+{
+    "token": "abc",
+    "secret_key": "abc",
+    "sign": "abc",
+    "data": {
+        "side": "BUY",
+        "type": 2,
+        "volume": "0.1",
+        "capital_pword": "",
+        "price": "22123.1",
+        "symbol": "btcusdt",
+        "platform": 5,
+        "language": "en",
+        "trigger_cond": 2,
+        "trigger_args": "0"
+    }
 }
 ```
