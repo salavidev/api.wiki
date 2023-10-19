@@ -202,7 +202,7 @@ Name | Data Type | Category | Description
 token | string | Mandatory | Open api token
 secret_key | string | Mandatory | Open api secret key
 sign | string | Mandatory | Digital signature for network communication data
-data | object | Mandatory | platform: `1 pc-web 2 h5 3 ios 4 andriod 5 open-api` <br /> language: `en,ko,zh,zh-tw` <br /> cancel_all: `cancel all orders:true or false`<br />order_type: `Order type: 1 = Limit, 2 = Market, 3 = Plan`<br /> order: `array of object: {"order_id":1187302,"symbol":"btcusdt"}`
+data | object | Mandatory | platform: `1 pc-web 2 h5 3 ios 4 andriod 5 open-api` <br /> language: `en,ko,zh,zh-tw` <br /> cancel_all: `cancel all orders:true or false`<br />order_type: `Order type: 1 = Limit, 2 = Market, 3 = Plan`<br /> order: `array of object: {"order_id":[1187302],"symbol":"btcusdt"}`
 </div></b>
 
 ```
