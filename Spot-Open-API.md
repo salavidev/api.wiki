@@ -210,19 +210,15 @@ data | object | Mandatory | platform: `1 pc-web 2 h5 3 ios 4 andriod 5 open-api`
     "token": "abc",
     "secret_key": "abc",
     "sign": "abc",
-    "data": {
+    "data":{
         "platform": 5,
         "language": "en",
-        "cancel_all": true,
-        "order_type": 1,
-        "order": [
+        "cancel_all": false,
+        "order_type": 0,
+        "order":[
             {
-                "order_id": 1928341,
-                "symbol": "btcusdt"
-            },
-            {
-                "order_id": 1928345,
-                "symbol": "ethusdt"
+                "symbol": "btcusdt",
+                "order_id": [387387632]
             }
         ]
     }
