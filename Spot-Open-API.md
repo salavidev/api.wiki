@@ -150,7 +150,7 @@ data | object | Mandatory | side : `The trading direction. BUY or SELL`<br /> ty
     "sign": "abc",
     "data": {
         "side": "BUY",
-        "type": 2,
+        "type": 1,
         "volume": "0.1",
         "capital_pword": "",
         "price": "22123.1",
