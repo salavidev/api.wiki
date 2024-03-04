@@ -78,7 +78,7 @@ Method: POST
 
 Content-Type: application/json
 
-  Url: /api/spot/v1/public/open_api/list [[Access URL]](https://api.salavi.com/api/spot/v1/public/open_api/list)
+  Url: /api/spot/v2/public/open_api/list [[Access URL]](https://api.salavi.com/api/spot/v2/public/open_api/list)
 
 
 <meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
@@ -198,7 +198,7 @@ Method: POST
 
 Content-Type: application/json
 
-  Url: /api/spot/v1/public/open_api/create [[Access URL]](https://api.salavi.com/api/spot/v1/public/open_api/create)
+  Url: /api/spot/v2/public/open_api/create [[Access URL]](https://api.salavi.com/api/spot/v2/public/open_api/create)
 
 
 <meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
@@ -261,7 +261,7 @@ Method: POST
 
 Content-Type: application/json
 
-  Url: /api/spot/v1/public/open_api/cancel [[Access URL]](https://api.salavi.com/api/spot/v1/public/open_api/cancel)
+  Url: /api/spot/v2/public/open_api/cancel [[Access URL]](https://api.salavi.com/api/spot/v2/public/open_api/cancel)
 
   <meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
 
