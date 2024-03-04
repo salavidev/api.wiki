@@ -24,8 +24,8 @@ The body data is as follows:
 }
 ```
 
-1. The values of `b` and `c` need to be JSON encoded. The value of `b` becomes: `["1","2","C"]`, and the value of `c` becomes: `{"a":1,"b":2}`.
-2. Replace double quotes (`"`) with an empty string in the values of `b` and `c`. Thus, `b` becomes: `[1,2,C]`, and `c` becomes: `{a:1,b:2}`.
+1. The values of `b` and `c` need to be JSON encoded. The value of `b` becomes: `["1", "2", "C"]`, and the value of `c` becomes: `{"a": 1, "b": 2}`.
+2. Replace double quotes (`"`) and blank ( ) with an empty string in the values of `b` and `c`. Thus, `b` becomes: `[1,2,C]`, and `c` becomes: `{a:1,b:2}`.
 3. Sort the keys at the first level, i.e., `a`, `b`, `c`, `d`.
 4. Concatenate strings: in the format key1value1key2value2. The final string is: `a1b[1,2,C]c{a:1,b:2}dd`.
 5. Concatenate with a secret key. If the secret key is `hijackxyz`, the result is: `a1b[1,2,C]c{a:1,b:2}ddhijackxyz`.
@@ -50,8 +50,8 @@ data['b'] = json.dumps(data['b'])
 data['c'] = json.dumps(data['c'])
 
 # Replace double quotes in 'b' and 'c'
-data['b'] = data['b'].replace('"', '')
-data['c'] = data['c'].replace('"', '')
+data['b'] = data['b'].replace('"', '').replace(' ', '')
+data['c'] = data['c'].replace('"', '').replace(' ', '')
 
 # Sort keys at the first level
 sorted_keys = sorted(data.keys())
