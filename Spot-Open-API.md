@@ -2,6 +2,74 @@
 ### Host: [https://api.salavi.com](https://api.salavi.com)
 ###
 ##
+### Parameter Signature
+
+The request method is `post`, with the header `Content-Type` set to `application/json`. The body of the request is in JSON format.
+
+The body data is as follows:
+
+```javascript
+{
+    "a": 1,
+    "b": [
+        "11",
+        "22",
+        "cc"
+    ],
+    "c": {
+        "a": 1,
+        "b": 2
+    },
+    "d": "d"
+}
+```
+
+1. The values of `b` and `c` need to be JSON encoded. The value of `b` becomes: `["1","2","C"]`, and the value of `c` becomes: `{"a":1,"b":2}`.
+2. Replace double quotes (`"`) with an empty string in the values of `b` and `c`. Thus, `b` becomes: `[1,2,C]`, and `c` becomes: `{a:1,b:2}`.
+3. Sort the keys at the first level, i.e., `a`, `b`, `c`, `d`.
+4. Concatenate strings: in the format key1value1key2value2. The final string is: `a1b[1,2,C]c{a:1,b:2}dd`.
+5. Concatenate with a secret key. If the secret key is `hijackxyz`, the result is: `a1b[1,2,C]c{a:1,b:2}ddhijackxyz`.
+6. MD5 encryption.
+
+#### Python example
+
+```python
+import json
+import hashlib
+
+# Original data
+data = {
+    "a": 1,
+    "b": ["11", "22", "cc"],
+    "c": {"a": 1, "b": 2},
+    "d": "d"
+}
+
+# JSON encode values in 'b' and 'c'
+data['b'] = json.dumps(data['b'])
+data['c'] = json.dumps(data['c'])
+
+# Replace double quotes in 'b' and 'c'
+data['b'] = data['b'].replace('"', '')
+data['c'] = data['c'].replace('"', '')
+
+# Sort keys at the first level
+sorted_keys = sorted(data.keys())
+
+# Concatenate strings
+concatenated_string = ''.join([f"{key}{data[key]}" for key in sorted_keys])
+
+# Concatenate key
+key = "hijackxyz"
+concatenated_string_with_key = concatenated_string + key
+
+# Compute MD5 hash
+md5_hash = hashlib.md5(concatenated_string_with_key.encode()).hexdigest()
+
+print(md5_hash)
+```
+
+
 ### Endpoint 1 - Order List 
 
 Retrieve Spot Trading Order List.
