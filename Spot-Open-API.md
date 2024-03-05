@@ -17,19 +17,19 @@ The body data is as follows:
         "cc"
     ],
     "c": {
-        "a": 1,
-        "b": 2
+        "b": 2,
+        "a": 1
     },
     "d": "d"
 }
 ```
-
-1. The values of `b` and `c` need to be JSON encoded. The value of `b` becomes: `["1", "2", "C"]`, and the value of `c` becomes: `{"a": 1, "b": 2}`.
-2. Replace double quotes (`"`) and blank ( ) with an empty string in the values of `b` and `c`. Thus, `b` becomes: `[1,2,C]`, and `c` becomes: `{a:1,b:2}`.
-3. Sort the keys at the first level, i.e., `a`, `b`, `c`, `d`.
-4. Concatenate strings: in the format key1value1key2value2. The final string is: `a1b[1,2,C]c{a:1,b:2}dd`.
-5. Concatenate with a secret key. If the secret key is `hijackxyz`, the result is: `a1b[1,2,C]c{a:1,b:2}ddhijackxyz`.
-6. MD5 encryption.
+1. Sort the keys of dictionary c
+2. The values of `b` and `c` need to be JSON encoded. The value of `b` becomes: `["1", "2", "C"]`, and the value of `c` becomes: `{"a": 1, "b": 2}`.
+3. Replace double quotes (`"`) and blank ( ) with an empty string in the values of `b` and `c`. Thus, `b` becomes: `[1,2,C]`, and `c` becomes: `{a:1,b:2}`.
+4. Sort the keys at the first level, i.e., `a`, `b`, `c`, `d`.
+5. Concatenate strings: in the format key1value1key2value2. The final string is: `a1b[1,2,C]c{a:1,b:2}dd`.
+6. Concatenate with a secret key. If the secret key is `hijackxyz`, the result is: `a1b[1,2,C]c{a:1,b:2}ddhijackxyz`.
+7. MD5 encryption.
 
 #### Python example
 
@@ -41,9 +41,12 @@ import hashlib
 data = {
     "a": 1,
     "b": ["11", "22", "cc"],
-    "c": {"a": 1, "b": 2},
+    "c": {"b": 2, "a": 1},
     "d": "d"
 }
+
+# Step 1: Sort the keys of dictionary c
+data['c'] = dict(sorted(data['c'].items()))
 
 # JSON encode values in 'b' and 'c'
 data['b'] = json.dumps(data['b'])
@@ -111,6 +114,7 @@ data | object | Mandatory | coin : `The target coin for the trade. eg. btc`<br /
 	}
 }
 ```
+**The "key" parameter in the data must be passed in order**
 
 
 List response descriptions:
@@ -230,6 +234,7 @@ data | object | Mandatory | side : `The trading direction. BUY or SELL`<br /> ty
     }
 }
 ```
+**The "key" parameter in the data must be passed in order**
 
 Create response descriptions:
 
