@@ -285,13 +285,15 @@ data | object | Mandatory | platform: `1 pc-web 2 h5 3 ios 4 andriod 5 open-api`
         "order_type": 0,
         "order":[
             {
-                "symbol": "btcusdt",
-                "order_id": [387387632]
+                "order_id": [387387632],
+                "symbol": "btcusdt"
             }
         ]
     }
 }
 ```
+
+**The "key" parameter in the order must be passed in order, with "order_id" preceding "symbol".**
 
 Cancel response descriptions:
 
