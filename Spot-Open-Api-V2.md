@@ -81,7 +81,7 @@ Method: POST
 
 Content-Type: application/json
 
-  Url: /api/spot/v1/public/open_api/list [[Access URL]](https://api.salavi.com/api/spot/v1/public/open_api/list)
+  Url: /api/spot/v2/public/open_api/list [[Access URL]](https://api.salavi.com/api/spot/v2/public/open_api/list)
 
 
 <meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
@@ -203,7 +203,7 @@ Method: POST
 
 Content-Type: application/json
 
-  Url: /api/spot/v1/public/open_api/create [[Access URL]](https://api.salavi.com/api/spot/v1/public/open_api/create)
+  Url: /api/spot/v2/public/open_api/create [[Access URL]](https://api.salavi.com/api/spot/v2/public/open_api/create)
 
 
 <meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
@@ -242,7 +242,6 @@ trigger_args | string | Optional| Trigger args
     "trigger_args": "0"
 }
 ```
-**The "key" parameter in the data must be passed in order**
 
 Create response descriptions:
 
@@ -274,7 +273,7 @@ Method: POST
 
 Content-Type: application/json
 
-  Url: /api/spot/v1/public/open_api/cancel [[Access URL]](https://api.salavi.com/api/spot/v1/public/open_api/cancel)
+  Url: /api/spot/v2/public/open_api/cancel [[Access URL]](https://api.salavi.com/api/spot/v2/public/open_api/cancel)
 
   <meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
 
@@ -283,30 +282,29 @@ Name | Data Type | Category | Description
 token | string | Mandatory | Open api token
 secret_key | string | Mandatory | Open api secret key
 sign | string | Mandatory | Digital signature for network communication data
-data | object | Mandatory | platform: `1 pc-web 2 h5 3 ios 4 andriod 5 open-api` <br /> language: `en,ko,zh,zh-tw` <br /> cancel_all: `cancel all orders:true or false`<br />order_type: `Order type: 1 = Limit, 2 = Market, 3 = Plan`<br /> order: `array of object: {"order_id":[1187302],"symbol":"btcusdt"}`
-</div></b>
+platform | int | Mandatory | 1 pc-web 2 h5 3 ios 4 andriod 5 open-api
+language | string | Mandatory | en,ko,zh,zh-tw
+cancel_all | int | Optional |  cancel all orders:1 yes 2 no
+order_type | int | Optional | Order type: 1 = Limit, 2 = Market, 3 = Plan
+order | array | Mandatory | array of string: <symbol>:<order_id1>,<order_id2>,...
 
 ```
 {
     "token": "abc",
     "secret_key": "abc",
     "sign": "abc",
-    "data":{
+    "data": {
         "platform": 5,
         "language": "en",
-        "cancel_all": false,
+        "cancel_all": 1,
         "order_type": 0,
-        "order":[
-            {
-                "order_id": [387387632],
-                "symbol": "btcusdt"
-            }
+        "order": [
+            "btcusdt:121,122,123",
+            "ethusdt:221,222,223"
         ]
     }
 }
 ```
-
-**The "key" parameter in the order must be passed in order, with "order_id" preceding "symbol".**
 
 Cancel response descriptions:
 
