@@ -126,7 +126,7 @@ Name | Data Type | Category | Description
 -- | -- | -- | --
 code | number | Mandatory | 0 = success
 message | string | Mandatory | 
-data | object | Mandatory | count : `The total number of data entries.`<br /> list : `The trading data.`<br /> id : `The order number. `<br />side: `The trading direction.`<br /> created_at : `The time the order was created.` <br /> modify_at: `The time the order was modified."`<br /> price: `Purchase price.` <br /> volume: `Purchase quantity.` <br /> deal_volume : `The quantity that has already been traded.` <br /> deal_price : `The price that has already been traded.` <br /> average_price : `The average price that has already been traded.` <br /> fee : `Transaction fee.` <br /> fee_dt : `Transaction fee discount.` <br /> status : `The order status. 1 = New order 2 = has been executed. 3 = has been partially executed. 4 = has been canceled.5 = pending cancel. 6 = expired `<br /> type : `Query type: 0 = Historical orders,1 = Current orders,2 = Historical trades,3 = Delivery orders` <br / > symbol : `The symbol of the trading pair.` <br /> symbol_name : `The name of the trading pair.` <br /> trigger_status : `Trigger status.` <br /> trigger_args : `Trigger args`
+data | object | Mandatory | count : `The total number of data entries.`<br /> list : `The trading data.`<br /> id : `The order number. `<br />side: `The trading direction.`<br /> created_at : `The time the order was created.` <br /> modify_at: `The time the order was modified."`<br /> price: `Purchase price.` <br /> volume: `Purchase quantity.` <br /> deal_volume : `The quantity that has already been traded.` <br /> deal_price : `The price that has already been traded.` <br /> average_price : `The average price that has already been traded.` <br /> fee : `Transaction fee.` <br /> fee_dt : `Transaction fee discount.` <br /> status : `The order status. 1 = New order 2 = has been executed. 3 = has been partially executed. 4 = has been canceled.5 = pending cancel. 6 = expired `<br /> type : `Query type: 0 = Historical orders,1 = Current orders,2 = Historical trades,3 = Delivery orders` <br / > symbol : `The symbol of the trading pair.` <br /> symbol_name : `The name of the trading pair.` <br /> trigger_status : `Trigger status. 0 - not triggered, 1 triggered` <br /> trigger_args : `Trigger args，Take Profit Price or Stop Loss Price`<br /> trigger_cond : `Trigger cond，0, 1 >= market price, 2 <= market price`
 </div></b>
 
 ```
@@ -222,7 +222,7 @@ symbol | string | Mandatory | The symbol of the trading pair. eg. btcusdt
 platform | int | Mandatory | 1 pc-web 2 h5 3 ios 4 andriod 5 open-api
 language | string | Mandatory | en,ko,zh,zh-tw
 trigger_cond | int | Optional | 1: >=,2: <=
-trigger_args | string | Optional| Trigger args
+trigger_args | string | Optional| Trigger args，Take Profit Price or Stop Loss Price
 
 
 ```
