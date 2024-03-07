@@ -341,8 +341,7 @@ sign | string | Mandatory | Digital signature for network communication data
     "sign": "abc"
 }
 ```
-
-Cancel response descriptions:
+The user balance response descriptions:
 
 <meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
 
