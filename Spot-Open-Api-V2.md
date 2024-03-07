@@ -331,7 +331,7 @@ Method: POST
 
 Content-Type: application/json
 
-  Url: /api/spot/v1/public/open_api/user/balance[[Access URL]](https://api.salavi.com/api/spot/v1/public/open_api/user/balance)
+  Url: /api/spot/v2/public/open_api/user/balance[[Access URL]](https://api.salavi.com/api/spot/v2/public/open_api/user/balance)
 
   <meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
 
