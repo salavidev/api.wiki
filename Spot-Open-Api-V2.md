@@ -322,3 +322,106 @@ message | string | Mandatory |
     "message": "",
 }
 ```
+
+### Endpoint 4 - User Balance
+
+Balance of user spot account.
+
+Method: POST
+
+Content-Type: application/json
+
+  Url: /api/spot/v1/public/open_api/user/balance[[Access URL]](https://api.salavi.com/api/spot/v1/public/open_api/user/balance)
+
+  <meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Name | Data Type | Category | Description
+-- | -- | -- | --
+token | string | Mandatory | Open api token
+secret_key | string | Mandatory | Open api secret key
+sign | string | Mandatory | Digital signature for network communication data
+```
+{
+    "token": "abc",
+    "secret_key": "abc",
+    "sign": "abc"
+}
+```
+The user balance response descriptions:
+
+<meta charset="utf-8"><b style="font-weight:normal;" ><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Name | Data Type | Category | Description
+-- | -- | -- | --
+code | number | Mandatory | 0 = success
+message | string | Mandatory | 
+data | object | Mandatory | 
+</div></b>
+
+The field of `data` description:
+
+Name | Data Type | Category | Description
+-- | -- | -- | --
+total_balance_symbol |string | Mandatory | The symbol of total balance
+total_balance | string | Mandatory | The total balance
+total_balance_usdt | string | Mandatory | The total balance priced in USDT
+icon_usdt | string | Mandatory | The Icon of USDT coin
+total_lock_balance_usdt | string | Mandatory | The total lock balance priced in USDT.
+all_coin_map | array | Mandatory | The list of all coins
+
+The field of `all_coin_map` description
+
+Name | Data Type | Category | Description
+-- | -- | -- | --
+coin_symbol |string | Mandatory | The symbol of coin
+normal_balance |string | Mandatory | Available balance.
+lock_balance |string | Mandatory | Frozen balance.
+lockup_balance |string | Mandatory | Locked balance.
+withdraw_balance | string | Mandatory | Withdrawal in process balance.
+total_lock_balance | string | Mandatory | Total frozen balance.
+can_lockup | bool | Mandatory | Can locked
+can_unlockup | bool | Mandatory | Can unlocked
+is_lockup_coin | bool | Mandatory | Is locked coin
+total_balance |string | Mandatory | The total balance
+total_balance |string | Mandatory | The total balance
+deposit_address | string | Mandatory | the Deposit address
+i_coin | string | Mandatory | The icon of coin
+full_name | string | Mandatory | The full name of coin
+st_hide | string | Mandatory | Is ST hide coin
+is_hot | bool | Mandatory | Is hot coin
+usdt_valuation | string | Mandatory | The total balance priced in USDT
+```
+{
+    "code": 0,
+    "message": "Success",
+    "data": {
+        "total_balance_symbol": "BTC",
+        "total_balance": "0.34299049",
+        "total_balance_usdt": "22837.8174",
+
+        "icon_usdt": "",
+        "total_lock_balance_usdt": "",
+        "all_coin_map": [
+            {
+                "coin_symbol": "btc",
+                "normal_balance": "0.03887954",
+                "lock_balance": "0.000625",
+                "lockup_balance": "0",
+                "withdraw_balance": "0",
+                "total_lock_balance": "0.000625",
+                "can_lockup": true,
+                "can_unlockup": true,
+                "is_lockup_coin": false,
+                "total_balance": "0.03950454",
+                "btc_valuation": "0.03950454",
+                "deposit_address": "",
+                "i_coin": "https://pic-1256941443.file.myqcloud.com/coin/1539228302277989493.png",
+                "full_name": "Bitcoin",
+                "st_hide": false,
+                "is_hot": true,
+                "usdt_valuation": "2630.38622634"
+            }
+        ]
+    }
+}
+```
