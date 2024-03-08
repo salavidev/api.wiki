@@ -100,6 +100,8 @@ page | int | Optional | The page number of the trade data.
 page_size | int | Optional | The number of trade data entries per page.
 type | int | Optional | Query type: 0 = Historical orders,1 = Current orders,2 = Historical trades,3 = Delivery orders
 hide_cancel | int | Optional | Hide canceled orders. 1 yes 2 no
+platform | int | Mandatory | 1 pc-web 2 h5 3 ios 4 andriod 5 open-api
+language | string | Optional | en-US,ko-KR,zh-CN,zh-TW
 
 ```
 {
@@ -114,7 +116,9 @@ hide_cancel | int | Optional | Hide canceled orders. 1 yes 2 no
     "page": 1,
     "page_size": 20,
     "type": 1,
-    "hide_cancel": 1
+    "hide_cancel": 1,
+    "language": "en-US",
+    "platform": 5
 }
 ```
 
@@ -220,7 +224,7 @@ capital_pword | string | Optional | capital password
 price | string | Mandatory | Trading price. This parameter is not needed for market orders.
 symbol | string | Mandatory | The symbol of the trading pair. eg. btcusdt
 platform | int | Mandatory | 1 pc-web 2 h5 3 ios 4 andriod 5 open-api
-language | string | Mandatory | en,ko,zh,zh-tw
+language | string | Optional | en-US,ko-KR,zh-CN,zh-TW
 trigger_cond | int | Optional | 1: >=,2: <=
 trigger_args | string | Optional| Trigger args，Take Profit Price or Stop Loss Price
 
@@ -237,7 +241,7 @@ trigger_args | string | Optional| Trigger args，Take Profit Price or Stop Loss 
     "price": "22123.1",
     "symbol": "btcusdt",
     "platform": 5,
-    "language": "en",
+    "language": "en-US",
     "trigger_cond": 2,
     "trigger_args": "0"
 }
@@ -283,7 +287,7 @@ token | string | Mandatory | Open api token
 secret_key | string | Mandatory | Open api secret key
 sign | string | Mandatory | Digital signature for network communication data
 platform | int | Mandatory | 1 pc-web 2 h5 3 ios 4 andriod 5 open-api
-language | string | Mandatory | en,ko,zh,zh-tw
+language | string | Optional | en-US,ko-KR,zh-CN,zh-TW
 cancel_all | int | Optional |  cancel all orders:1 yes 2 no
 order_type | int | Optional | Order type: 1 = Limit, 2 = Market, 3 = Plan
 order | array | Mandatory | array of string: <symbol>:<order_id1>,<order_id2>,...
@@ -293,16 +297,14 @@ order | array | Mandatory | array of string: <symbol>:<order_id1>,<order_id2>,..
     "token": "abc",
     "secret_key": "abc",
     "sign": "abc",
-    "data": {
-        "platform": 5,
-        "language": "en",
-        "cancel_all": 1,
-        "order_type": 0,
-        "order": [
-            "btcusdt:121,122,123",
-            "ethusdt:221,222,223"
-        ]
-    }
+    "platform": 5,
+    "language": "en",
+    "cancel_all": 1,
+    "order_type": 0,
+    "order": [
+        "btcusdt:121,122,123",
+        "ethusdt:221,222,223"
+   ]
 }
 ```
 
@@ -340,11 +342,15 @@ Name | Data Type | Category | Description
 token | string | Mandatory | Open api token
 secret_key | string | Mandatory | Open api secret key
 sign | string | Mandatory | Digital signature for network communication data
+platform | int | Mandatory | 1 pc-web 2 h5 3 ios 4 andriod 5 open-api
+language | string | Optional | en-US,ko-KR,zh-CN,zh-TW
 ```
 {
     "token": "abc",
     "secret_key": "abc",
-    "sign": "abc"
+    "sign": "abc",
+    "platform": 5,
+    "language": "zh-CN"
 }
 ```
 The user balance response descriptions:
