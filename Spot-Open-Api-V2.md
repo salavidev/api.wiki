@@ -105,7 +105,6 @@ language | string | Optional | en-US,ko-KR,zh-CN,zh-TW
 ```
 {
     "token": "abc",
-    "secret_key": "abc",
     "sign": "abc",
     "coin": "btc",
     "base": "usdt",
@@ -230,7 +229,6 @@ trigger_args | string | Optional| Trigger args，Take Profit Price or Stop Loss 
 ```
 {
     "token": "abc",
-    "secret_key": "abc",
     "sign": "abc",
     "side": "BUY",
     "type": 1,
@@ -292,7 +290,6 @@ order | array | Mandatory | array of string: <symbol>:<order_id1>,<order_id2>,..
 ```
 {
     "token": "abc",
-    "secret_key": "abc",
     "sign": "abc",
     "platform": 5,
     "language": "en",
@@ -343,7 +340,6 @@ language | string | Optional | en-US,ko-KR,zh-CN,zh-TW
 ```
 {
     "token": "abc",
-    "secret_key": "abc",
     "sign": "abc",
     "platform": 5,
     "language": "zh-CN"
