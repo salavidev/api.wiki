@@ -89,7 +89,6 @@ Content-Type: application/json
 Name | Data Type | Category | Description
 -- | -- | -- | --
 token | string | Mandatory | Open api token
-secret_key | string | Mandatory | Open api secret key
 sign | string | Mandatory | Digital signature for network communication data
 coin | string | Optional | The target coin for the trade. eg. btc
 base | string | Optional | The base coin for the trade. eg. usdt
@@ -215,7 +214,6 @@ Content-Type: application/json
 Name | Data Type | Category | Description
 -- | -- | -- | --
 token | string | Mandatory | Open api token
-secret_key | string | Mandatory | Open api secret key
 sign | string | Mandatory | Digital signature for network communication data
 side | string | Mandatory | The trading direction. BUY or SELL
 type | int | Mandatory | Order type: 1 = Limit, 2 = Market, 3 = Plan
@@ -284,7 +282,6 @@ Content-Type: application/json
 Name | Data Type | Category | Description
 -- | -- | -- | --
 token | string | Mandatory | Open api token
-secret_key | string | Mandatory | Open api secret key
 sign | string | Mandatory | Digital signature for network communication data
 platform | int | Mandatory | 1 pc-web 2 h5 3 ios 4 andriod 5 open-api
 language | string | Optional | en-US,ko-KR,zh-CN,zh-TW
@@ -340,7 +337,6 @@ Content-Type: application/json
 Name | Data Type | Category | Description
 -- | -- | -- | --
 token | string | Mandatory | Open api token
-secret_key | string | Mandatory | Open api secret key
 sign | string | Mandatory | Digital signature for network communication data
 platform | int | Mandatory | 1 pc-web 2 h5 3 ios 4 andriod 5 open-api
 language | string | Optional | en-US,ko-KR,zh-CN,zh-TW
