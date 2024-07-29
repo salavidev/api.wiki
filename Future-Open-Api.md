@@ -1,8 +1,8 @@
-###
-### Host: [https://api.salavi.com](https://api.salavi.com)
-###
 ##
-### Parameter Signature
+## Host: [https://api.salavi.com](https://api.salavi.com)
+##
+##
+## Parameter Signature
 
 The request method is `post`, with the header `Content-Type` set to `application/json`. The body of the request is in JSON format.
 
@@ -31,7 +31,7 @@ The body data is as follows:
 6. Concatenate with a secret key. If the secret key is `hijackxyz`, the result is: `a1b[1,2,C]c{a:1,b:2}ddhijackxyz`.
 7. MD5 encryption.
 
-#### Python example
+### Python example
 
 ```python
 import json
