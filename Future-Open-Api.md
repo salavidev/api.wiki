@@ -1,7 +1,5 @@
-##
 ## Host: [https://api.salavi.com](https://api.salavi.com)
-##
-##
+
 ## Parameter Signature
 
 The request method is `post`, with the header `Content-Type` set to `application/json`. The body of the request is in JSON format.
