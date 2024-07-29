@@ -6,7 +6,7 @@ Open a new trading position.
 
 ### Content-Type: application/json
 
-### Url: /api/contract/v1/open_position [Access URL]
+### Url: /api/openapi/order/place [Access URL]
 
 ### Request Parameters
 
@@ -89,7 +89,7 @@ Reverse an existing trading position with one click.
 
 ### Content-Type: application/json
 
-### Url: /api/contract/v1/reverse_position [Access URL]
+### Url: /api/openapi/order/place [Access URL]
 
 ### Request Parameters
 
@@ -156,7 +156,7 @@ Increase an existing trading position.
 
 ### Content-Type: application/json
 
-### Url: /api/contract/v1/increase_position [Access URL]
+### Url: /api/openapi/order/place [Access URL]
 
 ### Request Parameters
 
@@ -226,7 +226,7 @@ Close an existing trading position.
 
 ### Content-Type: application/json
 
-### Url: /api/contract/v1/close_position [Access URL]
+### Url: /api/openapi/order/place [Access URL]
 
 ### Request Parameters
 
@@ -293,7 +293,7 @@ Place a conditional order in the trading system.
 
 ### Content-Type: application/json
 
-### Url: /api/contract/v1/place_conditional_order [Access URL]
+### Url: /api/openapi/order/place [Access URL]
 
 ### Request Parameters
 
@@ -362,7 +362,7 @@ Retrieve the list of placed orders.
 
 ### Content-Type: application/json
 
-### Url: /api/contract/v1/order_list [Access URL]
+### Url: /api/openapi/order/order_list [Access URL]
 
 ### Request Parameters
 
@@ -501,7 +501,7 @@ Cancel a specific order.
 
 ### Content-Type: application/json
 
-### Url: /api/contract/v1/cancel_order [Access URL]
+### Url: /api/openapi/order/cancel [Access URL]
 
 ### Request Parameters
 
