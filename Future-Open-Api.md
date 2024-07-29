@@ -78,13 +78,13 @@ print(md5_hash)
 
 Open a new trading position.
 
-### Method: POST
+Method: POST
 
-### Content-Type: application/json
+Content-Type: application/json
 
-### Url: /api/openapi/order/place [Access URL]
+Url: /api/openapi/order/place [Access URL]
 
-### Request Parameters
+Request Parameters
 
 | Name                | Data Type | Category  | Description                                                  |
 |---------------------|------------|-----------|--------------------------------------------------------------|
@@ -113,7 +113,7 @@ Open a new trading position.
 | api_key             | string     | Mandatory | API key                                                      |
 | sign                | string     | Mandatory | Digital signature                                            |
 
-### Example Request
+Example Request
 
 ```json
 {
@@ -135,7 +135,7 @@ Open a new trading position.
 }
 ```
 
-### Response Descriptions
+Response Descriptions
 
 | Name    | Data Type | Category  | Description            |
 |---------|-----------|-----------|------------------------|
@@ -144,7 +144,7 @@ Open a new trading position.
 | data    | object    | Mandatory | Response data object   |
 | - uuid  | string    | Mandatory | Unique identifier for the opened position |
 
-### Example Response
+Example Response
 
 ```json
 {
