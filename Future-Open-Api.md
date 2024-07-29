@@ -1,3 +1,79 @@
+###
+### Host: [https://api.salavi.com](https://api.salavi.com)
+###
+##
+### Parameter Signature
+
+The request method is `post`, with the header `Content-Type` set to `application/json`. The body of the request is in JSON format.
+
+The body data is as follows:
+
+```javascript
+{
+    "a": 1,
+    "b": [
+        "11",
+        "22",
+        "cc"
+    ],
+    "c": {
+        "b": 2,
+        "a": 1
+    },
+    "d": "d"
+}
+```
+1. Sort the keys of dictionary c
+2. The values of `b` and `c` need to be JSON encoded. The value of `b` becomes: `["1", "2", "C"]`, and the value of `c` becomes: `{"a": 1, "b": 2}`.
+3. Replace double quotes (`"`) and blank ( ) with an empty string in the values of `b` and `c`. Thus, `b` becomes: `[1,2,C]`, and `c` becomes: `{a:1,b:2}`.
+4. Sort the keys at the first level, i.e., `a`, `b`, `c`, `d`.
+5. Concatenate strings: in the format key1value1key2value2. The final string is: `a1b[1,2,C]c{a:1,b:2}dd`.
+6. Concatenate with a secret key. If the secret key is `hijackxyz`, the result is: `a1b[1,2,C]c{a:1,b:2}ddhijackxyz`.
+7. MD5 encryption.
+
+#### Python example
+
+```python
+import json
+import hashlib
+
+# Original data
+data = {
+    "a": 1,
+    "b": ["11", "22", "cc"],
+    "c": {"b": 2, "a": 1},
+    "d": "d"
+}
+
+# Step 1: Sort the keys of dictionary c
+data['c'] = dict(sorted(data['c'].items()))
+
+# JSON encode values in 'b' and 'c'
+data['b'] = json.dumps(data['b'])
+data['c'] = json.dumps(data['c'])
+
+# Replace double quotes in 'b' and 'c'
+data['b'] = data['b'].replace('"', '').replace(' ', '')
+data['c'] = data['c'].replace('"', '').replace(' ', '')
+
+# Sort keys at the first level
+sorted_keys = sorted(data.keys())
+
+# Concatenate strings
+concatenated_string = ''.join([f"{key}{data[key]}" for key in sorted_keys])
+
+# Concatenate key
+key = "hijackxyz"
+concatenated_string_with_key = concatenated_string + key
+
+# Compute MD5 hash
+md5_hash = hashlib.md5(concatenated_string_with_key.encode()).hexdigest()
+
+print(md5_hash)
+```
+
+
+
 ## Endpoint - Open Position
 
 Open a new trading position.
