@@ -161,13 +161,13 @@ Example Response
 
 Reverse an existing trading position with one click.
 
-### Method: POST
+Method: POST
 
-### Content-Type: application/json
+Content-Type: application/json
 
-### Url: /api/openapi/order/place [Access URL]
+Url: /api/openapi/order/place [Access URL]
 
-### Request Parameters
+Request Parameters
 
 | Name            | Data Type | Category  | Description                                                  |
 |-----------------|-----------|-----------|--------------------------------------------------------------|
@@ -184,7 +184,7 @@ Reverse an existing trading position with one click.
 | api_key         | string    | Mandatory | API key for authentication                                   |
 | sign            | string    | Mandatory | Digital signature                                            |
 
-### Example Request
+Example Request
 
 ```json
 {
@@ -203,7 +203,7 @@ Reverse an existing trading position with one click.
 }
 ```
 
-### Response Descriptions
+Response Descriptions
 
 | Name    | Data Type | Category  | Description            |
 |---------|-----------|-----------|------------------------|
@@ -212,7 +212,7 @@ Reverse an existing trading position with one click.
 | data    | object    | Mandatory | Response data object   |
 | - uuid  | string    | Mandatory | Unique identifier for the reversed position |
 
-### Example Response
+Example Response
 
 ```json
 {
@@ -228,13 +228,13 @@ Reverse an existing trading position with one click.
 
 Increase an existing trading position.
 
-### Method: POST
+Method: POST
 
-### Content-Type: application/json
+Content-Type: application/json
 
-### Url: /api/openapi/order/place [Access URL]
+Url: /api/openapi/order/place [Access URL]
 
-### Request Parameters
+Request Parameters
 
 | Name                | Data Type | Category  | Description                                                  |
 |---------------------|-----------|-----------|--------------------------------------------------------------|
@@ -254,7 +254,7 @@ Increase an existing trading position.
 | api_key             | string    | Mandatory | API key for authentication                                   |
 | sign                | string    | Mandatory | Digital signature                                            |
 
-### Example Request
+Example Request
 
 ```json
 {
@@ -274,7 +274,7 @@ Increase an existing trading position.
 }
 ```
 
-### Response Descriptions
+Response Descriptions
 
 | Name    | Data Type | Category  | Description            |
 |---------|-----------|-----------|------------------------|
@@ -283,7 +283,7 @@ Increase an existing trading position.
 | data    | object    | Mandatory | Response data object   |
 | - uuid  | string    | Mandatory | Unique identifier for the increased position |
 
-### Example Response
+Example Response
 
 ```json
 {
@@ -298,13 +298,13 @@ Increase an existing trading position.
 
 Close an existing trading position.
 
-### Method: POST
+Method: POST
 
-### Content-Type: application/json
+Content-Type: application/json
 
-### Url: /api/openapi/order/place [Access URL]
+Url: /api/openapi/order/place [Access URL]
 
-### Request Parameters
+Request Parameters
 
 | Name                | Data Type | Category  | Description                                                  |
 |---------------------|------------|-----------|--------------------------------------------------------------|
@@ -322,7 +322,7 @@ Close an existing trading position.
 | margin_multiple     | int        | Mandatory | Leverage                                                     |
 | sign                | string     | Mandatory | Digital signature                                            |
 
-### Example Request
+Example Request
 
 ```json
 {
@@ -340,7 +340,7 @@ Close an existing trading position.
 }
 ```
 
-### Response Descriptions
+Response Descriptions
 
 | Name    | Data Type | Category  | Description            |
 |---------|-----------|-----------|------------------------|
@@ -349,7 +349,7 @@ Close an existing trading position.
 | data    | object    | Mandatory | Response data object   |
 | - uuid  | string    | Mandatory | Unique identifier for the closed position |
 
-### Example Response
+Example Response
 
 ```json
 {
@@ -365,13 +365,13 @@ Close an existing trading position.
 
 Place a conditional order in the trading system.
 
-### Method: POST
+Method: POST
 
-### Content-Type: application/json
+Content-Type: application/json
 
-### Url: /api/openapi/order/place [Access URL]
+Url: /api/openapi/order/place [Access URL]
 
-### Request Parameters
+Request Parameters
 
 | Name            | Data Type | Category  | Description                                                                                                   |
 |-----------------|-----------|-----------|---------------------------------------------------------------------------------------------------------------|
@@ -389,7 +389,7 @@ Place a conditional order in the trading system.
 | time            | int       | Mandatory | Timestamp of the request                                                                                       |
 | sign            | string    | Mandatory | Digital signature for authentication                                                                          |
 
-### Example Request
+Example Request
 
 ```json
 {
@@ -409,7 +409,7 @@ Place a conditional order in the trading system.
 }
 ```
 
-### Response Descriptions
+Response Descriptions
 
 | Name    | Data Type | Category  | Description            |
 |---------|-----------|-----------|------------------------|
@@ -418,7 +418,7 @@ Place a conditional order in the trading system.
 | data    | object    | Mandatory | Response data object   |
 | - uuid  | string    | Mandatory | Unique identifier for the conditional order |
 
-### Example Response
+Example Response
 
 ```json
 {
@@ -434,13 +434,13 @@ Place a conditional order in the trading system.
 
 Retrieve the list of placed orders.
 
-### Method: POST
+Method: POST
 
-### Content-Type: application/json
+Content-Type: application/json
 
-### Url: /api/openapi/order/order_list [Access URL]
+Url: /api/openapi/order/order_list [Access URL]
 
-### Request Parameters
+Request Parameters
 
 | Name        | Data Type | Category  | Description                        |
 |-------------|-----------|-----------|------------------------------------|
@@ -451,7 +451,7 @@ Retrieve the list of placed orders.
 | time        | int       | Mandatory | Timestamp of the request           |
 | sign        | string    | Mandatory | Digital signature for authentication |
 
-### Example Request
+Example Request
 
 ```json
 {
@@ -464,7 +464,7 @@ Retrieve the list of placed orders.
 }
 ```
 
-### Response Descriptions
+Response Descriptions
 
 | Name          | Data Type | Category  | Description                          |
 |---------------|-----------|-----------|--------------------------------------|
@@ -513,7 +513,7 @@ Retrieve the list of placed orders.
 | -- page_size  | int       | Mandatory | Page size                            |
 | -- total_size | int       | Mandatory | Total size                           |
 
-### Example Response
+Example Response
 
 ```json
 {
@@ -573,13 +573,13 @@ Retrieve the list of placed orders.
 
 Cancel a specific order.
 
-### Method: POST
+Method: POST
 
-### Content-Type: application/json
+Content-Type: application/json
 
-### Url: /api/openapi/order/cancel [Access URL]
+Url: /api/openapi/order/cancel [Access URL]
 
-### Request Parameters
+Request Parameters
 
 | Name        | Data Type | Category  | Description                        |
 |-------------|-----------|-----------|------------------------------------|
@@ -588,7 +588,7 @@ Cancel a specific order.
 | time        | int       | Mandatory | Timestamp of the request           |
 | sign        | string    | Mandatory | Digital signature for authentication |
 
-### Example Request
+Example Request
 
 ```json
 {
@@ -599,7 +599,7 @@ Cancel a specific order.
 }
 ```
 
-### Response Descriptions
+Response Descriptions
 
 | Name    | Data Type | Category  | Description         |
 |---------|-----------|-----------|---------------------|
@@ -607,7 +607,7 @@ Cancel a specific order.
 | message | string    | Mandatory | Response message    |
 | data    | object    | Optional  | Response data object |
 
-### Example Response
+Example Response
 
 ```json
 {
