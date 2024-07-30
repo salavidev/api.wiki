@@ -72,7 +72,7 @@ print(md5_hash)
 
 
 
-## Endpoint - Open Position
+## Endpoint1 - Open Position
 
 Open a new trading position.
 
@@ -100,13 +100,9 @@ Request Parameters
 | stop_loss_price     | string     | Optional  | Stop loss price                                              |
 | position_effect     | int        | Mandatory | 1 for open, 2 for close                                      |
 | margin_type         | int        | Mandatory | 1 for cross margin, 2 for isolated margin                    |
-| posi_id             | string     | Optional  | Position ID for close, increase position, and reverse position |
-| reverse_posi        | int        | Optional  |                                                             |
 | type                | int        | Mandatory | 1 for regular user, 2 for copy trading user, 3 for trial fund user |
-| trigger_type        | int        | Mandatory | 1 for latest price, 2 for index price; currently only supports latest price |
 | curt_price          | string     | Optional  | Current price                                                |
 | margin_multiple     | int        | Mandatory | Leverage                                                     |
-| trigger_price       | string     | Optional  | Trigger price for stop orders                                |
 | time                | int        | Mandatory | Current timestamp                                            |
 | api_key             | string     | Mandatory | API key                                                      |
 | sign                | string     | Mandatory | Digital signature                                            |
@@ -155,7 +151,7 @@ Example Response
 ```
 
 
-## Endpoint - One-click Reverse Position
+## Endpoint 2 - One-click Reverse Position
 
 Reverse an existing trading position with one click.
 
@@ -222,7 +218,7 @@ Example Response
 }
 ```
 
-## Endpoint - Increase Position
+## Endpoint 3 - Increase Position
 
 Increase an existing trading position.
 
@@ -292,7 +288,7 @@ Example Response
     }
 }
 ```
-## Endpoint - Close Position
+## Endpoint 4 - Close Position
 
 Close an existing trading position.
 
@@ -359,7 +355,7 @@ Example Response
 }
 ```
 
-## Endpoint - Place Conditional Order
+## Endpoint 5 - Place Conditional Order
 
 Place a conditional order in the trading system.
 
@@ -428,7 +424,7 @@ Example Response
 }
 ```
 
-## Endpoint - Order List
+## Endpoint 6 - Order List
 
 Retrieve the list of placed orders.
 
@@ -567,7 +563,7 @@ Example Response
 }
 ```
 
-## Endpoint - Cancel Order
+## Endpoint 7 - Cancel Order
 
 Cancel a specific order.
 
