@@ -72,7 +72,7 @@ print(md5_hash)
 
 
 
-## Endpoint1 - Open Position
+## Endpoint 1 - Open Position
 
 Open a new trading position.
 
@@ -468,44 +468,11 @@ Response Descriptions
 | - list        | array     | Mandatory | List of orders                       |
 | -- contract_id | int       | Mandatory | Contract ID                          |
 | -- order_id   | string    | Mandatory | Order ID                             |
-| -- client_order_id | string | Optional | Client Order ID                       |
 | -- price      | string    | Mandatory | Order price                          |
 | -- quantity   | string    | Mandatory | Order quantity                       |
-| -- left_quantity | string | Mandatory | Remaining quantity                    |
 | -- side       | int       | Mandatory | Order side: 1 for buy, -1 for sell   |
-| -- place_timestamp | int | Mandatory | Order placement timestamp            |
-| -- match_amt  | string    | Optional  | Matched amount                       |
-| -- match_price | string  | Optional  | Matched price                        |
-| -- match_quantity | string | Optional | Matched quantity                     |
 | -- order_status | int    | Mandatory | Order status: 1 for new, 2 for filled, 3 for partially filled, 4 for canceled, 5 for pending cancel, 6 for expired |
-| -- frozen_price | string | Mandatory | Frozen price                         |
-| -- order_sub_type | int  | Optional  | Order subtype                        |
-| -- stop_price | string  | Optional  | Stop price                           |
-| -- stop_condition | int  | Optional  | Stop condition                       |
-| -- position_effect | int | Mandatory | Position effect: 1 for open, 2 for close |
-| -- margin_multiple | int | Mandatory | Margin multiple (leverage)           |
-| -- margin_type | int    | Mandatory | Margin type: 1 for cross, 2 for isolated |
-| -- init_margin_rate | string | Optional | Initial margin rate                   |
-| -- fc_order_id | string | Optional  | Follow copy order ID                  |
-| -- fee_rate  | string    | Optional  | Fee rate                             |
-| -- contract_unit | string | Optional | Contract unit                         |
-| -- delta_price | string | Optional  | Delta price                           |
-| -- avg_price  | string    | Optional  | Average price                        |
 | -- order_type | int       | Mandatory | Order type: 1 for limit, 3 for market |
-| -- posi_id    | string    | Optional  | Position ID                          |
-| -- is_follow  | int       | Optional  | Is follow order                      |
-| -- follow_id  | string    | Optional  | Follow ID                            |
-| -- follow_order_id | string | Optional | Follow order ID                      |
-| -- followed_posi_id | string | Optional | Followed position ID                 |
-| -- stop_profit_price | string | Optional | Stop profit price                    |
-| -- stop_loss_price | string | Optional | Stop loss price                      |
-| -- close_profit_lose | string | Optional | Close profit/loss                    |
-| -- fee       | string    | Optional  | Fee                                  |
-| -- type      | int       | Mandatory | User type: 1 for regular, 2 for copy trading, 3 for trial fund |
-| - metadata    | object    | Mandatory | Metadata object                      |
-| -- page       | int       | Mandatory | Page number                          |
-| -- page_size  | int       | Mandatory | Page size                            |
-| -- total_size | int       | Mandatory | Total size                           |
 
 Example Response
 
@@ -518,47 +485,13 @@ Example Response
             {
                 "contract_id": 10003,
                 "order_id": "5246727261415097991",
-                "client_order_id": "",
                 "price": "3500",
                 "quantity": "1",
-                "left_quantity": "1",
                 "side": -1,
-                "place_timestamp": 1722258914659708,
-                "match_amt": "0",
-                "match_price": "",
-                "match_quantity": "",
                 "order_status": 2,
-                "frozen_price": "3500",
-                "order_sub_type": 1,
-                "stop_price": "0",
-                "stop_condition": 0,
-                "position_effect": 1,
-                "margin_multiple": 100,
-                "margin_type": 1,
-                "init_margin_rate": "0.01",
-                "fc_order_id": "",
-                "fee_rate": "",
-                "contract_unit": "0.1",
-                "delta_price": "0",
-                "avg_price": "",
-                "order_type": 1,
-                "posi_id": "524672726141509638",
-                "is_follow": 0,
-                "follow_id": "",
-                "follow_order_id": "",
-                "followed_posi_id": "",
-                "stop_profit_price": "",
-                "stop_loss_price": "",
-                "close_profit_lose": "",
-                "fee": "",
-                "type": 1
+                "order_type": 1
             }
-        ],
-        "metadata": {
-            "page": 0,
-            "page_size": 0,
-            "total_size": 0
-        }
+        ]
     }
 }
 ```
