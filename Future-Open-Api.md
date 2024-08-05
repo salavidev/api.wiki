@@ -111,7 +111,7 @@ Example Request
 
 ```json
 {
-    "contract_id": 10003,
+    "symbol":"ETH-USDT",
     "special_type": 3,
     "side": 1,
     "order_type": 3,
@@ -165,7 +165,7 @@ Request Parameters
 
 | Name            | Data Type | Category  | Description                                                  |
 |-----------------|-----------|-----------|--------------------------------------------------------------|
-| contract_id     | int       | Mandatory | Contract ID                                                  |
+| symbol         | string        | Mandatory | symbol name                                                |
 | side            | int       | Mandatory | Direction: 1 for long, -1 for short                          |
 | order_type      | int       | Mandatory | Order type: 1 for limit order, 3 for market order            |
 | position_effect | int       | Mandatory | 1 for open, 2 for close                                      |
@@ -182,7 +182,7 @@ Example Request
 
 ```json
 {
-    "contract_id": 10003,
+    "symbol":"ETH-USDT",
     "side": 1,
     "order_type": 3,
     "position_effect": 1,
@@ -232,7 +232,7 @@ Request Parameters
 
 | Name                | Data Type | Category  | Description                                                  |
 |---------------------|-----------|-----------|--------------------------------------------------------------|
-| contract_id         | int       | Mandatory | Contract ID                                                  |
+| symbol         | string        | Mandatory | symbol name                                                |
 | special_type        | int       | Mandatory | Order type:                                                  |
 |                     |           |           | - 13: Existing position + increase position + limit order    |
 |                     |           |           | - 14: Existing position + increase position + market order   |
@@ -252,7 +252,7 @@ Example Request
 
 ```json
 {
-    "contract_id": 10003,
+    "symbol":"ETH-USDT",
     "special_type": 3,
     "side": 1,
     "order_type": 3,
@@ -302,7 +302,7 @@ Request Parameters
 
 | Name                | Data Type | Category  | Description                                                  |
 |---------------------|------------|-----------|--------------------------------------------------------------|
-| contract_id         | int        | Mandatory | Contract ID                                                  |
+| symbol         | string        | Mandatory | symbol name                                                |
 | special_type        | int        | Mandatory | Order type:                                                  |
 |                     |            |           | - 15: Existing position + close position + limit order       |
 |                     |            |           | - 16: Existing position + close position + market order; includes market order to close all positions |
@@ -320,7 +320,7 @@ Example Request
 
 ```json
 {
-    "contract_id": 10003,
+    "symbol":"ETH-USDT",
     "special_type": 16,
     "side": -1,
     "order_type": 3,
@@ -369,7 +369,7 @@ Request Parameters
 
 | Name            | Data Type | Category  | Description                                                                                                   |
 |-----------------|-----------|-----------|---------------------------------------------------------------------------------------------------------------|
-| contract_id     | int       | Mandatory | Contract ID                                                                                                   |
+| symbol         | string        | Mandatory | symbol name                                                |
 | special_type    | int       | Mandatory | Special type: 7 for market plan order                                                                         |
 | side            | int       | Mandatory | Direction: 1 for long, -1 for short                                                                           |
 | order_type      | int       | Mandatory | Order type: 1 for limit order, 3 for market order                                                             |
@@ -387,7 +387,7 @@ Example Request
 
 ```json
 {
-    "contract_id": 10003,
+    "symbol":"ETH-USDT",
     "special_type": 7,
     "side": 1,
     "order_type": 3,
@@ -439,7 +439,7 @@ Request Parameters
 | Name        | Data Type | Category  | Description                        |
 |-------------|-----------|-----------|------------------------------------|
 | platform_id | int       | Mandatory | Platform ID                        |
-| contract_id | int       | Mandatory | Contract ID                        |
+| symbol         | string        | Mandatory | symbol name                                                |
 | page        | int       | Mandatory | Page number                        |
 | page_size   | int       | Mandatory | Number of orders per page          |
 | time        | int       | Mandatory | Timestamp of the request           |
@@ -450,7 +450,7 @@ Example Request
 ```json
 {
     "platform_id": 0,
-    "contract_id": 0,
+   "symbol":"ETH-USDT",
     "page": 1,
     "page_size": 15,
     "time": 1722258915,
@@ -510,7 +510,7 @@ Request Parameters
 
 | Name        | Data Type | Category  | Description                        |
 |-------------|-----------|-----------|------------------------------------|
-| contract_id | int       | Mandatory | Contract ID                        |
+| symbol         | string        | Mandatory | symbol name                                                |
 | order_id    | string    | Mandatory | Order ID to be canceled            |
 | time        | int       | Mandatory | Timestamp of the request           |
 | sign        | string    | Mandatory | Digital signature for authentication |
@@ -519,7 +519,7 @@ Example Request
 
 ```json
 {
-    "contract_id": 10003,
+    "symbol":"ETH-USDT",
     "order_id": "5246727261415097991",
     "time": 1722259056,
     "sign": "59b0a23f8a3a89dadf84a9f9d8e832be"
