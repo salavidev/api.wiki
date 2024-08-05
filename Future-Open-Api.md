@@ -101,7 +101,6 @@ Request Parameters
 | position_effect     | int        | Mandatory | 1 for open, 2 for close                                      |
 | margin_type         | int        | Mandatory | 1 for cross margin, 2 for isolated margin                    |
 | type                | int        | Mandatory | 1 for regular user, 2 for copy trading user, 3 for trial fund user |
-| curt_price          | string     | Optional  | Current price                                                |
 | margin_multiple     | int        | Mandatory | Leverage                                                     |
 | time                | int        | Mandatory | Current timestamp                                            |
 | api_key             | string     | Mandatory | API key                                                      |
@@ -167,8 +166,14 @@ Request Parameters
 |-----------------|-----------|-----------|--------------------------------------------------------------|
 | symbol         | string        | Mandatory | symbol name                                                |
 | side            | int       | Mandatory | Direction: 1 for long, -1 for short                          |
+| special_type        | int        | Mandatory | Order type:                                                  |
+|                     |            |           | - 1: Regular limit order to open a position                  |
+|                     |            |           | - 2: Limit order + preset stop-profit and stop-loss to open a position |
+|                     |            |           | - 3: Regular market order to open a position                 |
+|                     |            |           | - 4: Market order + preset stop-profit and stop-loss to open a position |
 | order_type      | int       | Mandatory | Order type: 1 for limit order, 3 for market order            |
 | position_effect | int       | Mandatory | 1 for open, 2 for close                                      |
+| quantity            | int        | Mandatory | Number of positions to open or close                         |
 | margin_type     | int       | Mandatory | 1 for cross margin, 2 for isolated margin                    |
 | posi_id         | string    | Mandatory | Position ID of the existing position to be reversed          |
 | reverse_posi    | int       | Mandatory | 1 to enable reverse position                                 |
@@ -184,7 +189,9 @@ Example Request
 {
     "symbol":"ETH-USDT",
     "side": 1,
+    "special_type":3,
     "order_type": 3,
+    "quantity":0,
     "position_effect": 1,
     "margin_type": 1,
     "posi_id": "1",
@@ -314,6 +321,7 @@ Request Parameters
 | posi_id             | string     | Mandatory | Position ID for the position to be closed                    |
 | type                | int        | Mandatory | 1 for regular user, 2 for copy trading user, 3 for trial fund user |
 | margin_multiple     | int        | Mandatory | Leverage                                                     |
+| api_key             | string     | Mandatory | API key                                                      |
 | sign                | string     | Mandatory | Digital signature                                            |
 
 Example Request
@@ -330,6 +338,7 @@ Example Request
     "posi_id": "524668755471245318",
     "type": 1,
     "margin_multiple": 100,
+"api_key":"xxx",
     "sign": "c9d7a02e379a796f04f16078cc9bfacc"
 }
 ```
@@ -381,6 +390,7 @@ Request Parameters
 | trigger_price   | string    | Mandatory | The price at which the order will be triggered                                                                |
 | margin_multiple | int       | Mandatory | Leverage                                                                                                       |
 | time            | int       | Mandatory | Timestamp of the request                                                                                       |
+| api_key             | string     | Mandatory | API key                                                      |
 | sign            | string    | Mandatory | Digital signature for authentication                                                                          |
 
 Example Request
@@ -399,6 +409,7 @@ Example Request
     "trigger_price": "3400",
     "margin_multiple": 100,
     "time": 1722257951,
+"api_key":"xxx",
     "sign": "c7b82dbefc0b7dbc8944ca6369aad71e"
 }
 ```
@@ -443,6 +454,7 @@ Request Parameters
 | page        | int       | Mandatory | Page number                        |
 | page_size   | int       | Mandatory | Number of orders per page          |
 | time        | int       | Mandatory | Timestamp of the request           |
+| api_key             | string     | Mandatory | API key                                                      |
 | sign        | string    | Mandatory | Digital signature for authentication |
 
 Example Request
@@ -454,6 +466,7 @@ Example Request
     "page": 1,
     "page_size": 15,
     "time": 1722258915,
+"api_key":"xxx",
     "sign": "47c55b1b6199b6eb478e185e230a1b06"
 }
 ```
@@ -513,6 +526,7 @@ Request Parameters
 | symbol         | string        | Mandatory | symbol name                                                |
 | order_id    | string    | Mandatory | Order ID to be canceled            |
 | time        | int       | Mandatory | Timestamp of the request           |
+| api_key             | string     | Mandatory | API key                                                      |
 | sign        | string    | Mandatory | Digital signature for authentication |
 
 Example Request
@@ -522,6 +536,7 @@ Example Request
     "symbol":"ETH-USDT",
     "order_id": "5246727261415097991",
     "time": 1722259056,
+    "api_key":"xxx",
     "sign": "59b0a23f8a3a89dadf84a9f9d8e832be"
 }
 ```
