@@ -86,7 +86,7 @@ Request Parameters
 
 | Name                | Data Type | Category  | Description                                                  |
 |---------------------|------------|-----------|--------------------------------------------------------------|
-| contract_id         | int        | Mandatory | Contract ID                                                  |
+| symbol         | string        | Mandatory | symbol name                                                |
 | special_type        | int        | Mandatory | Order type:                                                  |
 |                     |            |           | - 1: Regular limit order to open a position                  |
 |                     |            |           | - 2: Limit order + preset stop-profit and stop-loss to open a position |
