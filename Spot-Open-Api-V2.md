@@ -89,7 +89,7 @@ Content-Type: application/json
 Name | Data Type | Category | Description
 -- | -- | -- | --
 token | string | Mandatory | Open api token
-sign | string | Mandatory | Digital signature for network communication data
+sign | string | Mandatory | The sign parameter is used to encrypt the entire data except for the sign field itself, and then append it
 coin | string | Optional | The target coin for the trade. eg. btc
 base | string | Optional | The base coin for the trade. eg. usdt
 side | string | Optional | The trading direction, "buy" or "sell".
@@ -334,7 +334,7 @@ Content-Type: application/json
 Name | Data Type | Category | Description
 -- | -- | -- | --
 token | string | Mandatory | Open api token
-sign | string | Mandatory | Digital signature for network communication data
+sign | string | Mandatory | The sign parameter is used to encrypt the entire data except for the sign field itself, and then append it
 platform | int | Mandatory | 1 pc-web 2 h5 3 ios 4 andriod 5 open-api
 language | string | Optional | en-US,ko-KR,zh-CN,zh-TW
 ```
