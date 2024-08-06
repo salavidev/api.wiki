@@ -213,7 +213,7 @@ Content-Type: application/json
 Name | Data Type | Category | Description
 -- | -- | -- | --
 token | string | Mandatory | Open api token
-sign | string | Mandatory | Digital signature for network communication data
+sign | string | Mandatory | The sign parameter is used to encrypt the entire data except for the sign field itself, and then append it
 side | string | Mandatory | The trading direction. BUY or SELL
 type | int | Mandatory | Order type: 1 = Limit, 2 = Market, 3 = Plan
 volume | string | Mandatory | Order quantity : 1 = Represents the quantity for buying or selling.2 = For buying, it represents the total price; for selling, it represents the total quantity.
@@ -280,7 +280,7 @@ Content-Type: application/json
 Name | Data Type | Category | Description
 -- | -- | -- | --
 token | string | Mandatory | Open api token
-sign | string | Mandatory | Digital signature for network communication data
+sign | string | Mandatory | The sign parameter is used to encrypt the entire data except for the sign field itself, and then append it
 platform | int | Mandatory | 1 pc-web 2 h5 3 ios 4 andriod 5 open-api
 language | string | Optional | en-US,ko-KR,zh-CN,zh-TW
 cancel_all | int | Optional |  cancel all orders:1 yes 2 no
