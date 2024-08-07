@@ -104,7 +104,7 @@ Request Parameters
 | margin_multiple     | int        | Mandatory | Leverage                                                     |
 | time                | int        | Mandatory | Current timestamp                                            |
 | api_key             | string     | Mandatory | API key                                                      |
-| sign                | string     | Mandatory | Digital signature                                            |
+| sign                | string     | Mandatory | The sign parameter is used to encrypt the entire data except for the sign field itself, and then append it                                            |
 
 Example Request
 
@@ -181,7 +181,7 @@ Request Parameters
 | margin_multiple | int       | Mandatory | Leverage                                                     |
 | time            | int       | Mandatory | Timestamp of the request                                     |
 | api_key         | string    | Mandatory | API key for authentication                                   |
-| sign            | string    | Mandatory | Digital signature                                            |
+| sign            | string    | Mandatory | The sign parameter is used to encrypt the entire data except for the sign field itself, and then append it                                           |
 
 Example Request
 
@@ -253,7 +253,7 @@ Request Parameters
 | type                | int       | Mandatory | 1 for regular user, 2 for copy trading user, 3 for trial fund user |
 | time                | int       | Mandatory | Timestamp of the request                                     |
 | api_key             | string    | Mandatory | API key for authentication                                   |
-| sign                | string    | Mandatory | Digital signature                                            |
+| sign                | string    | Mandatory | The sign parameter is used to encrypt the entire data except for the sign field itself, and then append it                                            |
 
 Example Request
 
@@ -322,7 +322,7 @@ Request Parameters
 | type                | int        | Mandatory | 1 for regular user, 2 for copy trading user, 3 for trial fund user |
 | margin_multiple     | int        | Mandatory | Leverage                                                     |
 | api_key             | string     | Mandatory | API key                                                      |
-| sign                | string     | Mandatory | Digital signature                                            |
+| sign                | string     | Mandatory | The sign parameter is used to encrypt the entire data except for the sign field itself, and then append it                                           |
 
 Example Request
 
@@ -391,7 +391,7 @@ Request Parameters
 | margin_multiple | int       | Mandatory | Leverage                                                                                                       |
 | time            | int       | Mandatory | Timestamp of the request                                                                                       |
 | api_key             | string     | Mandatory | API key                                                      |
-| sign            | string    | Mandatory | Digital signature for authentication                                                                          |
+| sign            | string    | Mandatory | The sign parameter is used to encrypt the entire data except for the sign field itself, and then append it                                                                          |
 
 Example Request
 
@@ -455,7 +455,7 @@ Request Parameters
 | page_size   | int       | Mandatory | Number of orders per page          |
 | time        | int       | Mandatory | Timestamp of the request           |
 | api_key             | string     | Mandatory | API key                                                      |
-| sign        | string    | Mandatory | Digital signature for authentication |
+| sign        | string    | Mandatory | The sign parameter is used to encrypt the entire data except for the sign field itself, and then append it |
 
 Example Request
 
@@ -527,7 +527,7 @@ Request Parameters
 | order_id    | string    | Mandatory | Order ID to be canceled            |
 | time        | int       | Mandatory | Timestamp of the request           |
 | api_key             | string     | Mandatory | API key                                                      |
-| sign        | string    | Mandatory | Digital signature for authentication |
+| sign        | string    | Mandatory | The sign parameter is used to encrypt the entire data except for the sign field itself, and then append it |
 
 Example Request
 
