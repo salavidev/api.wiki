@@ -558,3 +558,56 @@ Example Response
     "data": {}
 }
 ```
+## Endpoint 8 - Set Stop Profit and Stop Loss
+
+Set or cancel the stop profit and stop loss for a specific position.
+
+### Method: POST
+
+### Content-Type: application/json
+
+### Url: /api/contract/v1/set_stop_profit_loss [Access URL]
+
+### Request Parameters
+
+| Name              | Data Type | Category  | Description                                                                    |
+|-------------------|-----------|-----------|--------------------------------------------------------------------------------|
+| symbol            | string    | Mandatory | The symbol of the contract to set stop profit and stop loss for (e.g., LINK-USDT)|
+| posi_id           | string    | Mandatory | The position ID to which the stop profit and stop loss will be applied          |
+| side              | int       | Mandatory | The direction of the position, 1 for long and -1 for short                      |
+| stop_profit_price | string    | Optional  | The stop profit price; leave empty to cancel                                    |
+| stop_loss_price   | string    | Optional  | The stop loss price; leave empty to cancel                                      |
+| api_key           | string    | Mandatory | API key for authentication                                                     |
+| sign              | string    | Mandatory | Digital signature for authentication                                           |
+
+### Example Request
+
+```json
+{
+    "symbol": "LINK-USDT",
+    "posi_id": "527796775696736262",
+    "side": 1,
+    "stop_profit_price": "",
+    "stop_loss_price": "",
+    "api_key": "6gl2yijpn5fymoaidzihyawgmuuv8cs5",
+    "sign": "d95a386101c9f93e8bf81994d571011f"
+}
+```
+
+### Response Descriptions
+
+| Name    | Data Type | Category  | Description         |
+|---------|-----------|-----------|---------------------|
+| code    | int       | Mandatory | 0 = success         |
+| message | string    | Mandatory | Response message    |
+| data    | object    | Optional  | Response data object |
+
+### Example Response
+
+```json
+{
+    "code": 0,
+    "message": "SUCCESS",
+    "data": {}
+}
+```
