@@ -123,7 +123,7 @@ Example Request
     "type": 1,
     "margin_multiple": 100,
     "time": 1721629409,
-    "api_key": "ju07gzpfg7cpaxvjla3dzlh3e0riv4xw",
+    "api_key": "xxx",
     "sign": "5a2910a547d7bfae1bddfb50ecc878f1e"
 }
 ```
@@ -199,7 +199,7 @@ Example Request
     "type": 1,
     "margin_multiple": 100,
     "time": 1721629409,
-    "api_key": "ju07gzpfg7cpaxvjla3dzlh3e0riv4xw",
+    "api_key": "xxx",
     "sign": "5a2910a547d7bfae1bddfb50ecc878f1e"
 }
 ```
@@ -270,7 +270,7 @@ Example Request
     "margin_type": 1,
     "type": 1,
     "time": 1721629409,
-    "api_key": "ju07gzpfg7cpaxvjla3dzlh3e0riv4xw",
+    "api_key": "xxx",
     "sign": "5a2910a547d7bfae1bddfb50ecc878f1e"
 }
 ```
@@ -589,7 +589,7 @@ Set or cancel the stop profit and stop loss for a specific position.
     "side": 1,
     "stop_profit_price": "",
     "stop_loss_price": "",
-    "api_key": "6gl2yijpn5fymoaidzihyawgmuuv8cs5",
+    "api_key": "xxx",
     "sign": "d95a386101c9f93e8bf81994d571011f"
 }
 ```
