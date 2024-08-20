@@ -566,7 +566,7 @@ Method: POST
 
 Content-Type: application/json
 
-Url: /api/contract/v1/set_stop_profit_loss [Access URL]
+Url: /api/openapi/order/stop_loss_profit [Access URL]
 
 Request Parameters
 
