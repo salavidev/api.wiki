@@ -562,13 +562,13 @@ Example Response
 
 Set or cancel the stop profit and stop loss for a specific position.
 
-### Method: POST
+Method: POST
 
-### Content-Type: application/json
+Content-Type: application/json
 
-### Url: /api/contract/v1/set_stop_profit_loss [Access URL]
+Url: /api/contract/v1/set_stop_profit_loss [Access URL]
 
-### Request Parameters
+Request Parameters
 
 | Name              | Data Type | Category  | Description                                                                    |
 |-------------------|-----------|-----------|--------------------------------------------------------------------------------|
@@ -580,7 +580,7 @@ Set or cancel the stop profit and stop loss for a specific position.
 | api_key           | string    | Mandatory | API key for authentication                                                     |
 | sign              | string    | Mandatory | Digital signature for authentication                                           |
 
-### Example Request
+Example Request
 
 ```json
 {
@@ -594,7 +594,7 @@ Set or cancel the stop profit and stop loss for a specific position.
 }
 ```
 
-### Response Descriptions
+Response Descriptions
 
 | Name    | Data Type | Category  | Description         |
 |---------|-----------|-----------|---------------------|
@@ -602,7 +602,7 @@ Set or cancel the stop profit and stop loss for a specific position.
 | message | string    | Mandatory | Response message    |
 | data    | object    | Optional  | Response data object |
 
-### Example Response
+Example Response
 
 ```json
 {
