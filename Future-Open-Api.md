@@ -627,7 +627,7 @@ Request Parameters
 
 | Name       | Data Type | Category  | Description                                              |
 |------------|-----------|-----------|----------------------------------------------------------|
-| symbol     | string    | Mandatory | The symbol of the contract to retrieve positions for (e.g., LINK-USDT) |
+| symbol     | string    | Optional | The symbol of the contract to retrieve positions for (e.g., LINK-USDT) |
 | page       | int       | Optional  | The page number to retrieve, starting from 1              |
 | page_size  | int       | Optional  | The number of positions to retrieve per page              |
 | api_key    | string    | Mandatory | API key for authentication                                |
