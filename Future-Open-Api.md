@@ -611,3 +611,152 @@ Example Response
     "data": {}
 }
 ```
+
+## Endpoint 8 - Position List (`posi_list`)
+
+This endpoint retrieves a list of positions for a specific contract or trading pair.
+
+Method: POST
+
+Content-Type: application/json
+
+Url: /api/contract/v1/posi_list [Access URL]
+
+Request Parameters
+
+| Name       | Data Type | Category  | Description                                              |
+|------------|-----------|-----------|----------------------------------------------------------|
+| symbol     | string    | Mandatory | The symbol of the contract to retrieve positions for (e.g., LINK-USDT) |
+| page       | int       | Optional  | The page number to retrieve, starting from 1              |
+| page_size  | int       | Optional  | The number of positions to retrieve per page              |
+| api_key    | string    | Mandatory | API key for authentication                                |
+| sign       | string    | Mandatory | Digital signature for authentication                      |
+
+Example Request
+
+```json
+{
+    "symbol": "LINK-USDT",
+    "page": 1,
+    "page_size": 20,
+    "api_key": "xxx",
+    "sign": "xxxxx"
+}
+```
+
+Response Descriptions
+
+| Name    | Data Type | Category  | Description                                              |
+|---------|-----------|-----------|----------------------------------------------------------|
+| code    | int       | Mandatory | 0 = success                                              |
+| message | string    | Mandatory | Response message                                         |
+| data    | object    | Mandatory | Contains the list of positions and metadata              |
+
+`data` Object
+
+| Name      | Data Type | Category  | Description                                              |
+|-----------|-----------|-----------|----------------------------------------------------------|
+| list      | array     | Mandatory | List of position objects                                 |
+
+`list` Object
+
+| Name                 | Data Type | Category  | Description                                              |
+|----------------------|-----------|-----------|----------------------------------------------------------|
+| contract_id          | int       | Mandatory | The contract ID                                          |
+| margin_type          | int       | Mandatory | 1 for Cross Margin, 2 for Isolated Margin                |
+| posi_side            | int       | Mandatory | 1 for long position, -1 for short position               |
+| posi_id              | string    | Mandatory | The unique identifier for the position                   |
+| init_margin_rate     | string    | Mandatory | The initial margin rate for the position                 |
+| margin_multiple      | int       | Mandatory | The leverage multiplier for the position                 |
+| maintain_margin_rate | string    | Mandatory | The maintenance margin rate                              |
+| init_margin          | string    | Mandatory | The initial margin amount                                |
+| extra_margin         | string    | Mandatory | Additional margin amount, if any                         |
+| open_amt             | string    | Mandatory | The total amount invested in opening the position        |
+| posi_qty             | string    | Mandatory | The quantity of the position                             |
+| frozen_open_qty      | string    | Mandatory | The quantity frozen for opening positions                |
+| frozen_close_qty     | string    | Mandatory | The quantity frozen for closing positions                |
+| posi_status          | int       | Mandatory | The status of the position (1 for open, 2 for closed)    |
+| close_profit_lose    | string    | Optional  | The profit or loss from closing the position             |
+| contract_unit        | string    | Mandatory | The contract unit size                                   |
+| stop_profit_price    | string    | Optional  | The stop profit price, if set                            |
+| stop_loss_price      | string    | Optional  | The stop loss price, if set                              |
+| is_follow            | int       | Optional  | 0 = Not a follow position, 1 = Follow position           |
+| follow_id            | string    | Optional  | The ID of the follow strategy, if applicable             |
+| follow_order_id      | string    | Optional  | The order ID for the follow strategy                     |
+| followed_posi_id     | string    | Optional  | The position ID of the followed order                    |
+| avg_price            | string    | Mandatory | The average opening price of the position                |
+| type                 | int       | Mandatory | 1 for standard user, 2 for copy trading user, 3 for demo |
+| open_time            | long      | Mandatory | The timestamp when the position was opened               |
+
+
+Example Response
+
+```json
+{
+    "code": 0,
+    "message": "SUCCESS",
+    "data": {
+        "list": [
+            {
+                "contract_id": 10009,
+                "margin_type": 1,
+                "posi_side": 1,
+                "posi_id": "527796775696736262",
+                "init_margin_rate": "0.01",
+                "margin_multiple": 100,
+                "maintain_margin_rate": "0.005",
+                "init_margin": "1.13861",
+                "extra_margin": "0",
+                "open_amt": "113.861",
+                "posi_qty": "11",
+                "frozen_open_qty": "0",
+                "frozen_close_qty": "0",
+                "posi_status": 1,
+                "close_profit_lose": "0",
+                "contract_unit": "1",
+                "stop_profit_price": "20",
+                "stop_loss_price": "10",
+                "is_follow": 0,
+                "follow_id": "",
+                "follow_order_id": "",
+                "followed_posi_id": "",
+                "avg_price": "10.351",
+                "type": 1,
+                "open_time": 1724120993296961
+            },
+            {
+                "contract_id": 10003,
+                "margin_type": 1,
+                "posi_side": 1,
+                "posi_id": "524668556130918406",
+                "init_margin_rate": "0.01",
+                "margin_multiple": 100,
+                "maintain_margin_rate": "0.005",
+                "init_margin": "3.38209",
+                "extra_margin": "0",
+                "open_amt": "338.209",
+                "posi_qty": "1",
+                "frozen_open_qty": "0",
+                "frozen_close_qty": "0",
+                "posi_status": 1,
+                "close_profit_lose": "0",
+                "contract_unit": "0.1",
+                "stop_profit_price": "",
+                "stop_loss_price": "",
+                "is_follow": 0,
+                "follow_id": "",
+                "follow_order_id": "",
+                "followed_posi_id": "",
+                "avg_price": "3382.09",
+                "type": 1,
+                "open_time": 1722256429140008
+            }
+        ],
+        "metadata": {
+            "page": 1,
+            "page_size": 20,
+            "total_size": 2
+        }
+    }
+}
+```
