@@ -612,7 +612,7 @@ Example Response
 }
 ```
 
-## Endpoint 8 - Position List
+## Endpoint 9 - Position List
 
 This endpoint retrieves a list of positions for a specific contract or trading pair.
 
