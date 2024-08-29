@@ -681,10 +681,6 @@ Response Descriptions
 | contract_unit        | string    | Mandatory | The contract unit size                                   |
 | stop_profit_price    | string    | Optional  | The stop profit price, if set                            |
 | stop_loss_price      | string    | Optional  | The stop loss price, if set                              |
-| is_follow            | int       | Optional  | 0 = Not a follow position, 1 = Follow position           |
-| follow_id            | string    | Optional  | The ID of the follow strategy, if applicable             |
-| follow_order_id      | string    | Optional  | The order ID for the follow strategy                     |
-| followed_posi_id     | string    | Optional  | The position ID of the followed order                    |
 | avg_price            | string    | Mandatory | The average opening price of the position                |
 | type                 | int       | Mandatory | 1 for standard user, 2 for copy trading user, 3 for demo |
 | open_time            | long      | Mandatory | The timestamp when the position was opened               |
@@ -717,41 +713,11 @@ Example Response
                 "contract_unit": "1",
                 "stop_profit_price": "20",
                 "stop_loss_price": "10",
-                "is_follow": 0,
-                "follow_id": "",
-                "follow_order_id": "",
-                "followed_posi_id": "",
                 "avg_price": "10.351",
                 "type": 1,
                 "open_time": 1724120993296961
             },
-            {
-                "contract_id": 10003,
-                "margin_type": 1,
-                "posi_side": 1,
-                "posi_id": "524668556130918406",
-                "init_margin_rate": "0.01",
-                "margin_multiple": 100,
-                "maintain_margin_rate": "0.005",
-                "init_margin": "3.38209",
-                "extra_margin": "0",
-                "open_amt": "338.209",
-                "posi_qty": "1",
-                "frozen_open_qty": "0",
-                "frozen_close_qty": "0",
-                "posi_status": 1,
-                "close_profit_lose": "0",
-                "contract_unit": "0.1",
-                "stop_profit_price": "",
-                "stop_loss_price": "",
-                "is_follow": 0,
-                "follow_id": "",
-                "follow_order_id": "",
-                "followed_posi_id": "",
-                "avg_price": "3382.09",
-                "type": 1,
-                "open_time": 1722256429140008
-            }
+            ......
         ],
         "metadata": {
             "page": 1,
