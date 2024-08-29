@@ -620,7 +620,8 @@ Method: POST
 
 Content-Type: application/json
 
-Url: /api/contract/v1/posi_list [Access URL]
+Url: /api/openapi/order/posi_list [Access URL]
+
 
 Request Parameters
 
